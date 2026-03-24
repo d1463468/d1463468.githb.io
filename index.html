@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>五子棋</h1>
+            <p class="instructions">點擊棋盤格線交叉點（格子）來落子，先連成五子者獲勝！</p>
+        </header>
+        
+        <div class="game-info">
+            <h2 id="status">目前輪到：黑子</h2>
+            <button id="restart-btn">重新開始遊戲</button>
+        </div>
+
+        <div id="board" class="board"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
